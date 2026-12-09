@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eeeeee;
+    color: black;
+}
+header {
+    background-color: black;
+    padding: 20px;
+}
+nav {
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+nav a:hover {
+    color: red;
+}
+.lion {
+    position: absolute;
+    right: 50px;
+    top: 120px;
+}
+.lion img {
+    width: 350px;
+    height: auto;
+}
+.hero {
+    background-color: #222222;
+    color: white;
+    padding: 100px 50px;
+    text-align: center;
+}
+.hero h3 {
+    color: red;
+}
+.hero h1 {
+    font-size: 45px;
+}
+.hero p {
+    font-size: 18px;
+    color: lightgray;
+}
+.main-btn {
+    background-color: red;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+.main-btn:hover {
+    background-color: darkred;
+}
+.About {
+    padding: 40px;
+    text-align: center;
+    background-color: white;
+}
+.About h2 {
+    color: red;
+}
+.About p {
+    font-size: 18px;
+}
+.Services {
+    padding: 40px;
+    text-align: center;
+    background-color: #eeeeee;
+}
+.Services h2 {
+    color: red;
+}
+
+.services-content div {
+    background-color: #222222;
+    color: white;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 200px;
+    border-radius: 5px;
+}
+.Membership {
+    padding: 40px;
+    text-align: center;
+    background-color: white;
+}
+.Membership h2 {
+    color: red;
+}
+.membership-content div {
+    background-color: #222222;
+    color: white;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 180px;
+    border-radius: 5px;
+}
+.Find {
+    padding: 40px;
+    text-align: center;
+    background-color: #eeeeee;
+}
+.Find h2 {
+    color: red;
+}
+.Find p {
+    font-size: 18px;
+    line-height: 30px;
+}
+.Contact {
+    padding: 40px;
+    text-align: center;
+    background-color: white;
+}
+.Contact h2 {
+    color: red;
+}
+.Contact p {
+    font-size: 18px;
+    line-height: 30px;
+}
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
